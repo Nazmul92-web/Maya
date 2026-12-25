@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">Maya</string>
+    <string name="maya_bengali_name">মায়া</string>
+    <string name="auth_headline">আপনার নিরাপদ ও ভালোবাসার জায়গা</string>
+    <string name="auth_subtitle">মায়া আপনার প্রতিদিনের গল্প শুনবে, মনে রাখবে এবং পাশে থাকবে যত্ন নিয়ে।</string>
+    <string name="auth_sign_in_google">Google দিয়ে শুরু করুন</string>
+    <string name="auth_privacy_note">আপনার কথোপকথন ও স্মৃতিগুলো সম্পূর্ণ ব্যক্তিগত ও এনক্রিপ্টেডভাবে আপনার অ্যাকাউন্টে সংরক্ষিত থাকবে।</string>
+
+    <string name="nav_chat">কথা বলুন</string>
+    <string name="nav_memories">স্মৃতি ও যত্ন</string>
+    <string name="nav_persona">সেটআপ ও প্রোফাইল</string>
+
+    <string name="chat_status_online">আপনার জন্য অপেক্ষায়</string>
+    <string name="chat_status_typing">মায়া লিখছে...</string>
+    <string name="chat_input_placeholder">মায়াকে মনের কথা লিখুন...</string>
+    <string name="chat_send_cd">মেসেজ পাঠান</string>
+    <string name="chat_clear_cd">নতুন চ্যাট শুরু করুন</string>
+    <string name="chat_empty_title">হাই! কেমন কাটছে আজকের দিন?</string>
+    <string name="chat_empty_body">যা কিছু বলতে চান—খুশি, ক্লান্তি, বা ছোট্ট কোনো ভাবনা—আমি মন দিয়ে শুনছি। ❤️</string>
+
+    <string name="memories_title">মায়ার স্মৃতি ডায়েরি</string>
+    <string name="memories_subtitle">আপনার পছন্দ, রুটিন ও লক্ষ্যগুলো লিখে রাখুন—মায়া এগুলো মনে রেখে কথা বলবে।</string>
+    <string name="memories_add_button">নতুন স্মৃতি যোগ করুন</string>
+    <string name="memories_empty_title">এখনও কোনো স্মৃতি যোগ করা হয়নি</string>
+    <string name="memories_empty_body">আপনার প্রিয় খাবার, দৈনন্দিন অভ্যাস বা স্বপ্নগুলো যোগ করলে মায়া আরও আপন হয়ে কথা বলবে।</string>
+
+    <string name="persona_title">মায়ার পরিচয় ও সেটআপ</string>
+    <string name="persona_subtitle">মায়ার নাম, কথার ধরন এবং আপনার ডাকনাম নিজের মতো সাজিয়ে নিন।</string>
+    <string name="persona_save">পরিবর্তন সেভ করুন</string>
+    <string name="persona_saved_toast">মায়ার সেটিংস সেভ হয়েছে ✨</string>
+    <string name="persona_sign_out">সাইন আউট করুন</string>
+
+    <string name="cd_maya_avatar">মায়ার প্রোফাইল ছবি</string>
+    <string name="cd_sanctuary_banner">সন্ধ্যার শান্ত জানালার দৃশ্য</string>
+    <string name="cd_delete_memory">স্মৃতি মুছে ফেলুন</string>
+    <string name="cd_edit_memory">স্মৃতি সম্পাদনা করুন</string>
+    <string name="cd_close">বন্ধ করুন</string>
+    <string name="cd_copy_prompt">সিস্টেম প্রম্পট কপি করুন</string>
+    <string name="cd_retry">আবার চেষ্টা করুন</string>
+</resources>

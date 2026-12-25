@@ -1,0 +1,129 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Stores companion identity settings, personalization preferences, and active mood for the authenticated user.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Owner Firebase Auth UID matching the document path wildcard."
+        },
+        "companionName": {
+          "type": "string",
+          "description": "Display name of the AI companion (1 to 40 chars, default Maya in Bengali)."
+        },
+        "userNickname": {
+          "type": "string",
+          "description": "Optional affectionate nickname the companion uses for the user (0 to 40 chars)."
+        },
+        "preferredLanguage": {
+          "type": "string",
+          "enum": ["bn", "bn_en", "en"],
+          "description": "Conversation language mode: Bengali, Banglish/mixed, or English."
+        },
+        "warmthLevel": {
+          "type": "string",
+          "enum": ["gentle", "affectionate", "playful"],
+          "description": "Tone warmth setting injected into Maya's system instruction."
+        },
+        "customPromptNote": {
+          "type": "string",
+          "description": "Additional personality or boundary notes added by the user (0 to 800 chars)."
+        },
+        "currentMood": {
+          "type": "string",
+          "description": "Latest emotional check-in mood key (0 to 40 chars)."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Creation timestamp written with FieldValue.serverTimestamp()."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Last update timestamp written with FieldValue.serverTimestamp()."
+        }
+      },
+      "required": [
+        "userId",
+        "companionName",
+        "userNickname",
+        "preferredLanguage",
+        "warmthLevel",
+        "customPromptNote",
+        "currentMood",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "MemoryItem": {
+      "title": "MemoryItem",
+      "description": "User-authored personal memory (preference, daily routine, goal, or feeling) remembered by Maya in chat context.",
+      "type": "object",
+      "properties": {
+        "category": {
+          "type": "string",
+          "enum": ["preference", "routine", "goal", "feeling"],
+          "description": "Memory category."
+        },
+        "content": {
+          "type": "string",
+          "description": "Personal memory note text (1 to 400 chars)."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Creation timestamp written with FieldValue.serverTimestamp()."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Last update timestamp written with FieldValue.serverTimestamp()."
+        }
+      },
+      "required": ["category", "content", "createdAt", "updatedAt"]
+    },
+    "ChatMessage": {
+      "title": "ChatMessage",
+      "description": "A single conversation turn between the user and Maya.",
+      "type": "object",
+      "properties": {
+        "role": {
+          "type": "string",
+          "enum": ["user", "model"],
+          "description": "Message sender role."
+        },
+        "text": {
+          "type": "string",
+          "description": "Message text content (1 to 8000 chars)."
+        },
+        "moodTag": {
+          "type": "string",
+          "description": "Optional mood check-in tag attached to a user message (0 to 40 chars)."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Creation timestamp written with FieldValue.serverTimestamp()."
+        }
+      },
+      "required": ["role", "text", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Per-user companion configuration and active mood profile."
+    },
+    "/users/{userId}/memories/{memoryId}": {
+      "schema": { "$ref": "#/entities/MemoryItem" },
+      "description": "Per-user personal memories injected into Maya's system prompt."
+    },
+    "/users/{userId}/messages/{messageId}": {
+      "schema": { "$ref": "#/entities/ChatMessage" },
+      "description": "Per-user persistent conversation history with Maya."
+    }
+  }
+}

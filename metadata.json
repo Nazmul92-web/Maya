@@ -1,0 +1,6 @@
+{
+  "name": "Maya",
+  "description": "A caring, supportive AI companion speaking natural Bengali with personal memory, daily care check-ins, and warm conversations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
